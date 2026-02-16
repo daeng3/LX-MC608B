@@ -29,7 +29,7 @@ const int currentVersion = 1;
 // ==================== KONFIGURASI GITHUB OTA ====================
 // Ganti dengan repo GitHub Anda!
 const String repoRaw     = "https://raw.githubusercontent.com/daeng3/LX-MC608B/refs/heads/main/";
-const String firmwareURL = repoRaw + "mc608b_firmware.bin";
+const String firmwareURL = repoRaw + "lexion-mc608b.ino.bin";
 const String versionURL  = repoRaw + "version.txt";
 
 // ==================== HARDWARE CONFIG ====================
